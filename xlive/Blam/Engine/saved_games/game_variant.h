@@ -337,7 +337,7 @@ enum e_ctf_engine_flags : int8
 	k_ctf_engine_flags_bits_required = CHAR_BITS
 };
 
-enum e_oddball_engine_waypoint_type
+enum e_oddball_engine_waypoint_type : uint16
 {
 	_oddball_waypoint_type_always_on = 0,
 	_oddball_waypoint_type_neutral = 1,
@@ -509,7 +509,7 @@ struct s_oddball_variant_settings
 {
 	c_flags_no_init<e_oddball_engine_flags, uint32, k_oddball_engine_flags_count> flags;
 	uint16 ball_count;
-	e_game_engine_weapon_hit ball_hit_damage;
+	uint16 ball_hit_damage;
 	e_oddball_player_speed speed_with_ball;
 	e_oddball_engine_waypoint_type waypoint_to_ball;
 };

@@ -268,7 +268,7 @@ bool network_game_definitions_decode_game_variant(c_bitstream* packet, s_game_va
 	{
 		variant->game_engine_variant.oddball.flags.set_unsafe(packet->read_integer("flags", k_oddball_engine_flags_bits_required));
 		variant->game_engine_variant.oddball.ball_count = (uint16)packet->read_integer("ball-count", bits_required_for(k_game_engine_oddball_maximum_balls));
-		variant->game_engine_variant.oddball.ball_hit_damage = (e_game_engine_weapon_hit)packet->read_integer("ball-hit-damage", k_game_engine_weapon_hit_bits_required);
+		variant->game_engine_variant.oddball.ball_hit_damage = (uint16)packet->read_integer("ball-hit-damage", k_game_engine_weapon_hit_bits_required);
 		variant->game_engine_variant.oddball.speed_with_ball = (e_oddball_player_speed)packet->read_integer("speed-with-ball", k_oddball_player_speed_bits_required);
 		variant->game_engine_variant.oddball.waypoint_to_ball = (e_oddball_engine_waypoint_type)packet->read_integer("waypoint-to-ball", k_oddball_waypoint_type_bits_required);
 		break;
