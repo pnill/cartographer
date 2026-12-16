@@ -259,7 +259,7 @@ enum e_ctf_engine_player_speed
 	k_ctf_engine_players_speed_invalid = NONE
 };
 
-enum e_oddball_player_speed : uint16
+enum e_oddball_player_speed
 {
 	_oddball_engine_player_speed_slow = 0,
 	_oddball_engine_player_speed_normal = 1,
@@ -337,7 +337,7 @@ enum e_ctf_engine_flags : int8
 	k_ctf_engine_flags_bits_required = CHAR_BITS
 };
 
-enum e_oddball_engine_waypoint_type : uint16
+enum e_oddball_engine_waypoint_type
 {
 	_oddball_waypoint_type_always_on = 0,
 	_oddball_waypoint_type_neutral = 1,
@@ -510,8 +510,8 @@ struct s_oddball_variant_settings
 	c_flags_no_init<e_oddball_engine_flags, uint32, k_oddball_engine_flags_count> flags;
 	uint16 ball_count;
 	uint16 ball_hit_damage;
-	e_oddball_player_speed speed_with_ball;
-	e_oddball_engine_waypoint_type waypoint_to_ball;
+	uint16 speed_with_ball;		// e_oddball_player_speed
+	uint16 waypoint_to_ball;	// e_oddball_engine_waypoint_type
 };
 
 struct s_king_variant_settings
